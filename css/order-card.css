@@ -142,9 +142,7 @@
 	gap: 12px;
 	padding-bottom: 12px;
 	border-bottom: 1px solid #f0f0f0;
-	/* no font-size / font-weight here on purpose:
-	   sizing/weight always comes from text-black / text1 / text2 below,
-	   never from the row container, so every row renders identically */
+	
 }
 
 .order-item-row-btn-quantity {
